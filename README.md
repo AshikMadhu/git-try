@@ -323,4 +323,4 @@ Inspired by:
 
 **Built for developers who prefer learning by doing.**
 
-© 2026 Git Mastery Platform
+
